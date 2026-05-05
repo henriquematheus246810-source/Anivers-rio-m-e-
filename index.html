@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Aniversário, Mãe ❤️</title>
+
+    <!--
+    ╔══════════════════════════════════════════════════════════════╗
+    ║  🌸 SITE DE HOMENAGEM DE ANIVERSÁRIO PARA MINHA MÃE 🌸     ║
+    ║  Criado com todo amor do mundo                              ║
+    ║  Apenas HTML + CSS — Nenhum JavaScript                     ║
+    ║  Todos os efeitos são feitos com animações CSS puras       ║
+    ╚══════════════════════════════════════════════════════════════╝
+    -->
+
+    <style>
+        /* ============================================================
+           VARIÁVEIS DE CORES — Paleta suave e elegante
+           ============================================================ */
+        :root {
+            --rosa-claro: #fce4ec;
+            --rosa-medio: #f8bbd0;
+            --rosa-escuro: #e91e63;
+            --rosa-profundo: #c2185b;
+            --dourado: #d4a574;
+            --dourado-claro: #fdf2e9;
+            --pessego: #fff0e6;
+            --lilas: #f3e5f5;
+            --lilas-medio: #e1bee7;
+            --branco: #ffffff;
+            --branco-creme: #fffaf7;
+            --texto-escuro: #4a3535;
+            --texto-medio: #6d4c4c;
+            --texto-suave: #8b6b6b;
+            --sombra-suave: 0 4px 20px rgba(180, 140, 140, 0.15);
+            --sombra-media: 0 8px 32px rgba(180, 140, 140, 0.2);
+            --sombra-dourada: 0 4px 24px rgba(180, 140, 100, 0.25);
+            --borda-radius: 18px;
+            --borda-radius-pequeno: 12px;
+            --transicao-suave: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* ============================================================
+           RESET & CONFIGURAÇÕES GERAIS
+           ============================================================ */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Palatino Linotype', 'Book Antiqua', 'Palatino', 'Georgia', 'Times New Roman', serif;
+            background: linear-gradient(160deg,
+                    #fce4ec 0%,
+                    #fff0e6 18%,
+                    #fdf2e9 35%,
+                    #fff5f0 50%,
+                    #f3e5f5 68%,
+                    #fce4ec 85%,
+                    #fff0e6 100%);
+            background-attachment: fixed;
+            min-height: 100vh;
+            color: var(--texto-escuro);
+            line-height: 1.7;
+            position: relative;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* ============================================================
+           CORAÇÕES FLUTUANTES DECORATIVOS (fundo)
+           Posicionados de forma fixa, animados com CSS puro
+           ============================================================ */
+        .coracao-flutuante {
+            position: fixed;
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0;
+            animation: flutuarCima 7s ease-in-out infinite;
+            font-size: 22px;
+            user-select: none;
+            color: var(--rosa-medio);
+        }
+
+        /* Posições e delays variados para cada coração */
+        .coracao-flutuante:nth-child(1) {
+            left: 5%;
+            bottom: -40px;
+            animation-delay: 0s;
+            animation-duration: 8s;
+            font-size: 18px;
+            color: #f8bbd0;
+        }
+        .coracao-flutuante:nth-child(2) {
+            left: 12%;
+            bottom: -40px;
+            animation-delay: 1.5s;
+            animation-duration: 7.5s;
+            font-size: 26px;
+            color: #f48fb1;
+        }
+        .coracao-flutuante:nth-child(3) {
+            left: 22%;
+            bottom: -40px;
+            animation-delay: 3s;
+            animation-duration: 9s;
+            font-size: 15px;
+            color: #e1bee7;
+        }
+        .coracao-flutuante:nth-child(4) {
+            left: 35%;
+            bottom: -40px;
+            animation-delay: 0.8s;
+            animation-duration: 6.5s;
+            font-size: 20px;
+            color: #f8bbd0;
+        }
+        .coracao-flutuante:nth-child(5) {
+            left: 48%;
+            bottom: -40px;
+            animation-delay: 2.2s;
+            animation-duration: 8.5s;
+            font-size: 28px;
+            color: #f48fb1;
+        }
+        .coracao-flutuante:nth-child(6) {
+            left: 58%;
+            bottom: -40px;
+            animation-delay: 4s;
+            animation-duration: 7s;
+            font-size: 16px;
+            color: #ce93d8;
+        }
+        .coracao-flutuante:nth-child(7) {
+            left: 68%;
+            bottom: -40px;
+            animation-delay: 1s;
+            animation-duration: 9.5s;
+            font-size: 24px;
+            color: #f8bbd0;
+        }
+        .coracao-flutuante:nth-child(8) {
+            left: 78%;
+            bottom: -40px;
+            animation-delay: 3.5s;
+            animation-duration: 7.8s;
+            font-size: 19px;
+            color: #f48fb1;
+        }
+        .coracao-flutuante:nth-child(9) {
+            left: 88%;
+            bottom: -40px;
+            animation-delay: 5s;
+            animation-duration: 8.2s;
+            font-size: 22px;
+            color: #e1bee7;
+        }
+        .coracao-flutuante:nth-child(10) {
+            left: 94%;
+            bottom: -40px;
+            animation-delay: 2.8s;
+            animation-duration: 6.8s;
+            font-size: 14px;
+            color: #f8bbd0;
+        }
+
+        /* Animação de flutuação — sobe devagar, balançando, e some no topo */
+        @keyframes flutuarCima {
+            0% {
+                opacity: 0;
+                transform: translateY(0) translateX(0) rotate(0deg) scale(0.6);
+            }
+            10% {
+                opacity: 0.35;
+            }
+            25% {
+                transform: translateY(-25vh) translateX(15px) rotate(8deg) scale(0.85);
+            }
+            50% {
+                transform: translateY(-50vh) translateX(-10px) rotate(-5deg) scale(1);
+                opacity: 0.3;
+            }
+            75% {
+                transform: translateY(-75vh) translateX(12px) rotate(6deg) scale(0.8);
+                opacity: 0.15;
+            }
+            100% {
+                opacity: 0;
+                transform: translateY(-105vh) translateX(-8px) rotate(-3deg) scale(0.4);
+            }
+        }
+
+        /* ============================================================
+           CONTAINER PRINCIPAL — O "cartão digital" central
+           ============================================================ */
+        .container-principal {
+            position: relative;
+            z-index: 1;
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 30px 24px 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 36px;
+        }
+
+        /* ============================================================
+           HEADER — Título principal e subtítulo
+           ============================================================ */
+        .header {
+            text-align: center;
+            padding: 40px 28px 30px;
+            background: var(--branco);
+            border-radius: var(--borda-radius);
+            box-shadow: var(--sombra-media);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(200, 160, 140, 0.2);
+        }
+
+        /* Detalhe decorativo no topo do header — linha gradiente */
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60%;
+            height: 4px;
+            background: linear-gradient(90deg,
+                    transparent,
+                    var(--dourado) 20%,
+                    var(--rosa-escuro) 50%,
+                    var(--dourado) 80%,
+                    transparent);
+            border-radius: 0 0 4px 4px;
+        }
+
+        /* Pequeno ornamento no canto */
+        .header::after {
+            content: '🌸';
+            position: absolute;
+            bottom: 12px;
+            right: 20px;
+            font-size: 28px;
+            opacity: 0.5;
+            animation: balancoSuave 4s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        @keyframes balancoSuave {
+            0%,
+            100% {
+                transform: rotate(0deg);
+            }
+            25% {
+                transform: rotate(8deg);
+            }
+            75% {
+                transform: rotate(-8deg);
+            }
+        }
+
+        .header .icone-topo {
+            font-size: 52px;
+            display: block;
+            margin-bottom: 10px;
+            animation: pulsarCoracao 1.6s ease-in-out infinite;
+        }
+
+        @keyframes pulsarCoracao {
+            0%,
+            100% {
+                transform: scale(1);
+            }
+            15% {
+                transform: scale(1.25);
+            }
+            30% {
+                transform: scale(1);
+            }
+            45% {
+                transform: scale(1.2);
+            }
+            60% {
+                transform: scale(1);
+            }
+        }
+
+        .header h1 {
+            font-family: 'Georgia', 'Palatino Linotype', 'Book Antiqua', serif;
+            font-size: clamp(2rem, 5vw, 3rem);
+            font-weight: 700;
+            background: linear-gradient(135deg, #c2185b 0%, #d4a574 40%, #c2185b 70%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: transparent;
+            margin-bottom: 10px;
+            letter-spacing: 0.5px;
+            line-height: 1.3;
+        }
+
+        .header .subtitulo {
+            font-family: 'Georgia', 'Palatino Linotype', serif;
+            font-size: clamp(1rem, 2.5vw, 1.25rem);
+            color: var(--texto-medio);
+            font-style: italic;
+            letter-spacing: 0.4px;
+            opacity: 0.85;
+        }
+
+        /* Linha decorativa abaixo do subtítulo */
+        .linha-decorativa {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 18px;
+        }
+        .linha-decorativa .linha {
+            width: 60px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--dourado), transparent);
+            border-radius: 2px;
+        }
+        .linha-decorativa .icone {
+            font-size: 16px;
+            color: var(--rosa-medio);
+            animation: pulsarCoracao 2s ease-in-out infinite;
+        }
+
+        /* ============================================================
+           SEÇÃO: TEXTO PRINCIPAL COM FADE-IN PROGRESSIVO
+           Este é o coração emocional do site
+           Cada parágrafo aparece lentamente, um após o outro
+           ============================================================ */
+        .secao-texto-principal {
+            background: var(--branco);
+            border-radius: var(--borda-radius);
+            padding: 36px 28px;
+            box-shadow: var(--sombra-media);
+            position: relative;
+            border-left: 5px solid transparent;
+            border-image: linear-gradient(180deg, var(--dourado), var(--rosa-medio), var(--dourado)) 1;
+            border-left-style: solid;
+            /* Fallback para navegadores que não suportam border-image bem */
+            border-left: 5px solid #e8c8b0;
+        }
+
+        /* Título da seção */
+        .secao-texto-principal .titulo-secao {
+            font-family: 'Georgia', serif;
+            font-size: 1.5rem;
+            color: var(--rosa-profundo);
+            text-align: center;
+            margin-bottom: 22px;
+            letter-spacing: 0.6px;
+            opacity: 0;
+            animation: fadeInUp 1s ease forwards;
+            animation-delay: 0.2s;
+        }
+
+        /* Cada parágrafo do texto principal */
+        .texto-fade {
+            opacity: 0;
+            transform: translateY(18px);
+            animation: fadeInUp 1.2s ease forwards;
+            margin-bottom: 14px;
+            font-size: clamp(1rem, 2.2vw, 1.15rem);
+            color: var(--texto-escuro);
+            line-height: 1.85;
+            text-indent: 0.5em;
+            letter-spacing: 0.3px;
+        }
+
+        /* Delays progressivos — o texto aparece linha por linha */
+        .texto-fade:nth-of-type(1) {
+            animation-delay: 0.6s;
+        }
+        .texto-fade:nth-of-type(2) {
+            animation-delay: 2.4s;
+        }
+        .texto-fade:nth-of-type(3) {
+            animation-delay: 4.2s;
+        }
+        .texto-fade:nth-of-type(4) {
+            animation-delay: 6.0s;
+        }
+        .texto-fade:nth-of-type(5) {
+            animation-delay: 7.8s;
+        }
+        .texto-fade:nth-of-type(6) {
+            animation-delay: 9.6s;
+        }
+        .texto-fade:nth-of-type(7) {
+            animation-delay: 11.4s;
+        }
+        .texto-fade:nth-of-type(8) {
+            animation-delay: 13.2s;
+        }
+        .texto-fade:nth-of-type(9) {
+            animation-delay: 15.0s;
+        }
+        .texto-fade:nth-of-type(10) {
+            animation-delay: 16.8s;
+        }
+
+        /* Animação de fade-in com leve subida */
+        @keyframes fadeInUp {
+            0% {
+                opacity: 0;
+                transform: translateY(18px);
+            }
+            60% {
+                opacity: 0.7;
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Coração pulsante no final do texto */
+        .coracao-final-texto {
+            display: inline-block;
+            animation: pulsarForte 1.2s ease-in-out infinite;
+            font-size: 1.3em;
+            vertical-align: middle;
+        }
+        @keyframes pulsarForte {
+            0%,
+            100% {
+                transform: scale(1);
+            }
+            30% {
+                transform: scale(1.4);
+            }
+            60% {
+                transform: scale(1);
+            }
+            80% {
+                transform: scale(1.25);
+            }
+        }
+
+        /* ============================================================
+           SEÇÃO: MOTIVOS PELOS QUAIS EU TE AMO
+           Grid de cards emocionantes
+           ============================================================ */
+        .secao-motivos {
+            background: var(--branco-creme);
+            border-radius: var(--borda-radius);
+            padding: 36px 24px;
+            box-shadow: var(--sombra-media);
+            border: 1px solid rgba(200, 170, 150, 0.18);
+        }
+
+        .secao-motivos .titulo-secao {
+            font-family: 'Georgia', serif;
+            font-size: 1.5rem;
+            color: var(--rosa-profundo);
+            text-align: center;
+            margin-bottom: 24px;
+            letter-spacing: 0.5px;
+        }
+
+        .grade-motivos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 16px;
+        }
+
+        .card-motivo {
+            background: var(--branco);
+            border-radius: var(--borda-radius-pequeno);
+            padding: 18px 16px;
+            box-shadow: var(--sombra-suave);
+            transition: var(--transicao-suave);
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            border: 1px solid rgba(220, 190, 180, 0.2);
+            cursor: default;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Efeito hover: elevação e glow dourado */
+        .card-motivo:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--sombra-dourada);
+            border-color: rgba(200, 150, 120, 0.4);
+        }
+
+        /* Pequeno detalhe no canto do card ao passar o mouse */
+        .card-motivo::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 0;
+            height: 0;
+            border-style: solid;
+            border-width: 0 24px 24px 0;
+            border-color: transparent var(--rosa-claro) transparent transparent;
+            opacity: 0;
+            transition: var(--transicao-suave);
+            border-radius: 0 0 0 6px;
+        }
+        .card-motivo:hover::after {
+            opacity: 0.7;
+        }
+
+        .card-motivo .numero-motivo {
+            font-family: 'Georgia', serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--rosa-medio);
+            min-width: 36px;
+            text-align: center;
+            line-height: 1;
+            flex-shrink: 0;
+        }
+
+        .card-motivo .texto-motivo {
+            font-family: 'Segoe UI', 'Tahoma', 'Geneva', 'Verdana', sans-serif;
+            font-size: 0.95rem;
+            color: var(--texto-medio);
+            line-height: 1.55;
+            letter-spacing: 0.2px;
+        }
+
+        .card-motivo .texto-motivo .coracao-pequeno {
+            color: var(--rosa-escuro);
+            font-size: 0.85em;
+        }
+
+        /* ============================================================
+           SEÇÃO: FRASES CURTAS EM BLOCOS ELEGANTES
+           ============================================================ */
+        .secao-frases {
+            background: var(--branco);
+            border-radius: var(--borda-radius);
+            padding: 36px 20px;
+            box-shadow: var(--sombra-media);
+            text-align: center;
+            border: 1px solid rgba(200, 170, 150, 0.15);
+        }
+
+        .secao-frases .titulo-secao {
+            font-family: 'Georgia', serif;
+            font-size: 1.5rem;
+            color: var(--rosa-profundo);
+            margin-bottom: 22px;
+            letter-spacing: 0.5px;
+        }
+
+        .grade-frases {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 14px;
+        }
+
+        .bloco-frase {
+            background: linear-gradient(135deg, #fffaf7 0%, #fdf2e9 50%, #fce4ec 100%);
+            border-radius: var(--borda-radius-pequeno);
+            padding: 20px 14px;
+            box-shadow: var(--sombra-suave);
+            transition: var(--transicao-suave);
+            border: 1px solid rgba(220, 180, 170, 0.25);
+            cursor: default;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            min-height: 80px;
+            position: relative;
+        }
+
+        .bloco-frase:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--sombra-dourada);
+            border-color: rgba(200, 140, 120, 0.45);
+            background: linear-gradient(135deg, #fff5f0 0%, #fce4ec 50%, #fdf2e9 100%);
+        }
+
+        .bloco-frase p {
+            font-family: 'Georgia', 'Palatino Linotype', serif;
+            font-size: 0.95rem;
+            font-style: italic;
+            color: var(--texto-escuro);
+            letter-spacing: 0.3px;
+            line-height: 1.5;
+        }
+
+        .bloco-frase .icone-frase {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 18px;
+            background: var(--branco);
+            border-radius: 50%;
+            padding: 4px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+            line-height: 1;
+        }
+
+        /* ============================================================
+           SEÇÃO: CARTA FINAL
+           Bloco destacado com tom mais profundo e emocionante
+           ============================================================ */
+        .secao-carta-final {
+            background: linear-gradient(160deg, #fffaf7 0%, #fdf2e9 40%, #fce4ec 100%);
+            border-radius: var(--borda-radius);
+            padding: 40px 28px;
+            box-shadow: var(--sombra-media);
+            position: relative;
+            border: 2px solid rgba(200, 160, 140, 0.3);
+            text-align: center;
+        }
+
+        /* Aspas decorativas gigantes no fundo */
+        .secao-carta-final::before {
+            content: '"';
+            position: absolute;
+            top: 10px;
+            left: 24px;
+            font-size: 120px;
+            font-family: 'Georgia', serif;
+            color: rgba(200, 150, 140, 0.12);
+            line-height: 1;
+            pointer-events: none;
+        }
+        .secao-carta-final::after {
+            content: '"';
+            position: absolute;
+            bottom: -30px;
+            right: 24px;
+            font-size: 120px;
+            font-family: 'Georgia', serif;
+            color: rgba(200, 150, 140, 0.12);
+            line-height: 1;
+            pointer-events: none;
+        }
+
+        .secao-carta-final .titulo-carta {
+            font-family: 'Georgia', serif;
+            font-size: 1.4rem;
+            color: var(--rosa-profundo);
+            margin-bottom: 18px;
+            letter-spacing: 0.5px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .secao-carta-final .texto-carta {
+            position: relative;
+            z-index: 1;
+            font-size: clamp(1rem, 2vw, 1.1rem);
+            color: var(--texto-escuro);
+            line-height: 1.9;
+            letter-spacing: 0.35px;
+            text-align: justify;
+            max-width: 600px;
+            margin: 0 auto 20px;
+        }
+
+        .secao-carta-final .frase-marcante {
+            font-family: 'Georgia', serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            font-style: italic;
+            color: var(--rosa-profundo);
+            letter-spacing: 0.5px;
+            position: relative;
+            z-index: 1;
+            margin-top: 8px;
+        }
+
+        /* Separador dentro da carta */
+        .separador-carta {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin: 20px auto;
+            position: relative;
+            z-index: 1;
+            max-width: 300px;
+        }
+        .separador-carta .tracejado {
+            flex: 1;
+            height: 1px;
+            border-top: 1.5px dotted var(--dourado);
+            opacity: 0.6;
+        }
+        .separador-carta .icone-separador {
+            font-size: 20px;
+            color: var(--rosa-medio);
+            animation: pulsarCoracao 1.8s ease-in-out infinite;
+        }
+
+        /* ============================================================
+           RODAPÉ — Assinatura com amor
+           ============================================================ */
+        .rodape {
+            text-align: center;
+            padding: 28px 20px;
+            background: var(--branco);
+            border-radius: var(--borda-radius);
+            box-shadow: var(--sombra-suave);
+            border: 1px solid rgba(200, 160, 140, 0.2);
+        }
+
+        .rodape .texto-rodape {
+            font-family: 'Georgia', 'Palatino Linotype', serif;
+            font-size: 1.15rem;
+            color: var(--texto-escuro);
+            letter-spacing: 0.4px;
+            font-style: italic;
+        }
+
+        .rodape .coracao-rodape {
+            display: inline-block;
+            font-size: 1.5em;
+            animation: pulsarForte 1.5s ease-in-out infinite;
+            vertical-align: middle;
+            margin: 0 4px;
+        }
+
+        .rodape .assinatura {
+            font-family: 'Segoe UI', 'Tahoma', 'Geneva', sans-serif;
+            font-size: 0.9rem;
+            color: var(--texto-suave);
+            margin-top: 6px;
+            letter-spacing: 0.5px;
+        }
+
+        /* ============================================================
+           RESPONSIVIDADE — Ajustes para telas menores
+           ============================================================ */
+        @media (max-width: 600px) {
+            .container-principal {
+                padding: 16px 12px 28px;
+                gap: 24px;
+            }
+
+            .header {
+                padding: 28px 16px 22px;
+            }
+            .header h1 {
+                font-size: 1.6rem;
+            }
+            .header .icone-topo {
+                font-size: 38px;
+            }
+
+            .secao-texto-principal {
+                padding: 24px 16px;
+                border-left-width: 4px;
+            }
+            .texto-fade {
+                font-size: 0.95rem;
+                text-indent: 0.3em;
+                margin-bottom: 10px;
+            }
+
+            .grade-motivos {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+            .card-motivo {
+                padding: 14px 12px;
+            }
+            .card-motivo .numero-motivo {
+                font-size: 1.3rem;
+                min-width: 28px;
+            }
+            .card-motivo .texto-motivo {
+                font-size: 0.88rem;
+            }
+
+            .grade-frases {
+                grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+                gap: 10px;
+            }
+            .bloco-frase {
+                padding: 16px 10px;
+                min-height: 65px;
+            }
+            .bloco-frase p {
+                font-size: 0.82rem;
+            }
+
+            .secao-carta-final {
+                padding: 28px 16px;
+            }
+            .secao-carta-final::before {
+                font-size: 70px;
+                top: 6px;
+                left: 12px;
+            }
+            .secao-carta-final::after {
+                font-size: 70px;
+                bottom: -20px;
+                right: 12px;
+            }
+            .secao-carta-final .texto-carta {
+                text-align: left;
+                font-size: 0.93rem;
+            }
+            .secao-carta-final .frase-marcante {
+                font-size: 1rem;
+            }
+
+            .secao-frases .titulo-secao,
+            .secao-motivos .titulo-secao,
+            .secao-texto-principal .titulo-secao,
+            .secao-carta-final .titulo-carta {
+                font-size: 1.25rem;
+            }
+
+            /* Reduzir delays em mobile para texto aparecer mais rápido */
+            .texto-fade:nth-of-type(1) {
+                animation-delay: 0.3s;
+            }
+            .texto-fade:nth-of-type(2) {
+                animation-delay: 1.5s;
+            }
+            .texto-fade:nth-of-type(3) {
+                animation-delay: 2.7s;
+            }
+            .texto-fade:nth-of-type(4) {
+                animation-delay: 3.9s;
+            }
+            .texto-fade:nth-of-type(5) {
+                animation-delay: 5.1s;
+            }
+            .texto-fade:nth-of-type(6) {
+                animation-delay: 6.3s;
+            }
+            .texto-fade:nth-of-type(7) {
+                animation-delay: 7.5s;
+            }
+            .texto-fade:nth-of-type(8) {
+                animation-delay: 8.7s;
+            }
+            .texto-fade:nth-of-type(9) {
+                animation-delay: 9.9s;
+            }
+            .texto-fade:nth-of-type(10) {
+                animation-delay: 11.1s;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .grade-frases {
+                grid-template-columns: 1fr 1fr;
+                gap: 8px;
+            }
+            .bloco-frase {
+                padding: 12px 8px;
+                min-height: 55px;
+            }
+            .bloco-frase p {
+                font-size: 0.75rem;
+            }
+            .card-motivo {
+                gap: 8px;
+                padding: 12px 10px;
+            }
+            .card-motivo .numero-motivo {
+                font-size: 1.1rem;
+                min-width: 22px;
+            }
+            .card-motivo .texto-motivo {
+                font-size: 0.8rem;
+            }
+            .header h1 {
+                font-size: 1.35rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!--
+    ╔══════════════════════════════════════════════════════════════╗
+    ║  CORAÇÕES FLUTUANTES DE FUNDO                              ║
+    ║  Flutuam suavemente pela tela, criando atmosfera mágica    ║
+    ╚══════════════════════════════════════════════════════════════╝
+    -->
+    <div class="coracao-flutuante" aria-hidden="true">❤️</div>
+    <div class="coracao-flutuante" aria-hidden="true">💕</div>
+    <div class="coracao-flutuante" aria-hidden="true">💗</div>
+    <div class="coracao-flutuante" aria-hidden="true">❤️</div>
+    <div class="coracao-flutuante" aria-hidden="true">💖</div>
+    <div class="coracao-flutuante" aria-hidden="true">💕</div>
+    <div class="coracao-flutuante" aria-hidden="true">💗</div>
+    <div class="coracao-flutuante" aria-hidden="true">❤️</div>
+    <div class="coracao-flutuante" aria-hidden="true">💖</div>
+    <div class="coracao-flutuante" aria-hidden="true">💕</div>
+
+    <!--
+    ╔══════════════════════════════════════════════════════════════╗
+    ║  CONTAINER PRINCIPAL — O Cartão Digital                    ║
+    ╚══════════════════════════════════════════════════════════════╝
+    -->
+    <main class="container-principal" role="main">
+
+        <!-- ============================================================
+             HEADER — Título e subtítulo
+             ============================================================ -->
+        <header class="header">
+            <span class="icone-topo" aria-hidden="true">🎂</span>
+            <h1>Feliz Aniversário, Mãe ❤️</h1>
+            <p class="subtitulo">Hoje celebramos a pessoa mais importante da minha vida</p>
+            <div class="linha-decorativa" aria-hidden="true">
+                <span class="linha"></span>
+                <span class="icone">💛</span>
+                <span class="linha"></span>
+            </div>
+        </header>
+
+        <!-- ============================================================
+             SEÇÃO: TEXTO PRINCIPAL COM EFEITO FADE-IN PROGRESSIVO
+             O texto aparece lentamente, linha por linha
+             ============================================================ -->
+        <section class="secao-texto-principal" aria-labelledby="titulo-texto-principal">
+            <h2 class="titulo-secao" id="titulo-texto-principal">💌 Uma Carta Para Você</h2>
+
+            <!--
+            Cada parágrafo abaixo tem a classe "texto-fade"
+            com animation-delay progressivo definido no CSS.
+            O texto aparece como se estivesse sendo revelado.
+            -->
+
+            <p class="texto-fade">
+                Mãe, hoje é o seu dia… mas, na verdade, todos os dias são seus, porque tudo na minha vida tem um pouco de você.
+            </p>
+
+            <p class="texto-fade">
+                Eu fico pensando em tudo que você já fez por mim… nas vezes que você se preocupou, cuidou, abriu mão de coisas suas só pra me ver bem. Talvez eu nunca consiga te agradecer do jeito que você merece, porque o que você faz por mim não tem preço.
+            </p>
+
+            <p class="texto-fade">
+                Você não é só minha mãe, você é minha base, meu abrigo, a pessoa que sempre acreditou em mim até quando eu mesmo duvidei. Se hoje eu sou quem eu sou, é por causa de você.
+            </p>
+
+            <p class="texto-fade">
+                Eu sei que nem sempre falo, nem sempre demonstro, mas eu te amo mais do que qualquer palavra consegue explicar. E tenho muito orgulho de ser seu filho.
+            </p>
+
+            <p class="texto-fade">
+                Eu só quero que você seja feliz, do mesmo jeito que você sempre tentou fazer eu ser. Você merece o mundo inteiro, mãe.
+            </p>
+
+            <p class="texto-fade">
+                Feliz aniversário… e obrigado por tudo. Eu te amo pra sempre <span class="coracao-final-texto" aria-label="coração">❤️</span>
+            </p>
+        </section>
+
+        <!-- ============================================================
+             SEÇÃO: MOTIVOS PELOS QUAIS EU TE AMO
+             18 motivos em cards elegantes com grid responsivo
+             ============================================================ -->
+        <section class="secao-motivos" aria-labelledby="titulo-motivos">
+            <h2 class="titulo-secao" id="titulo-motivos">💝 Motivos Pelos Quais Eu Te Amo</h2>
+
+            <div class="grade-motivos">
+
+                <div class="card-motivo">
+                    <span class="numero-motivo" aria-hidden="true">01</span>
+                    <span class="texto-motivo"><span class="coracao-pequeno">❤️</span> Pelo seu amor incondicional que nunca mede esforços</span>
+                </div>
+
+                <div class="card-motivo">
+                    <span class="numero-motivo" aria-hidden="true">02</span>
+                    <span class="texto-motivo"><span class="coracao-pequeno">❤️</span> Pela sua força silenciosa que me inspira todos os dias</span>
+                </div>
+
+                <div class="card-motivo">
+                    <span class="numero-motivo" aria-hidden="true">03</span>
+                    <span class="texto-motivo"><span class="coracao-pequeno">❤️</span> Pelo seu abraço que cura qualquer dor em segundos</span>
+                </div>
+
+                <div class="card-motivo">
+                    <span class="numero-motivo" aria-hidden="true">04</span>
+                    <span class="texto-motivo"><span class="coracao-pequeno">❤️</span> Pela sua sabedoria que me guia nas horas mais difíceis</span>
+                </div>
+
+                <div class="card-motivo">
+                    <span class="numero-motivo" aria-hidden="true">05</span>
+                    <span class="texto-motivo"><span class="coracao-pequeno">❤️</span> Pelo seu sorriso que ilumina até os meus dias mais escuros</span>
+                </div>
+
+                <div class="card-motivo">
+                    <span class="numero-motivo" aria-hidden="true">06</span>
+                    <span class="texto-motivo"><span class="coracao-pequeno">❤️</span> Por sempre acreditar em mim, mesmo quando eu mesmo duvidei</span>
+                </div>
+
+                <div class="card-motivo">
+                    <span class="numero-motivo" aria-hidden="true">07</span>
+                    <span class="texto-motivo"><span class="coracao-pequeno">❤️</span> Pela sua paciência infinita nos meus momentos mais difíceis</span>
+                </div>
+
+                <div class="card-motivo">
+                    <span class="numero-motivo" aria-hidden="true">08</span>
+                    <span class="texto-motivo"><span class="coracao-pequeno">❤️</span> Por cada noite que passou em claro se preocupando comigo</span>
+                </div>
+
+                <div class="card-motivo">
+                    <span class="numero-motivo" aria-hidden="true">09</span>
+                    <span class="texto-motivo"><span class="coracao-pequeno">❤️</span> Pelo seu colo que é — e sempre será — meu refúgio mais seguro</span>
+                </div>
+
+                <div class="card-motivo">
+                    <span class="numero-motivo" aria-hidden="true">10</span>
+                    <span class="texto-motivo"><span class="coracao-pequeno">❤️</span> Por me ensinar o verdadeiro significado da palavra bondade</span>
+                </div>
+
+                <div class="card-motivo">
+                    <span class="numero-motivo" aria-hidden="true">11</span>
+                    <span class="texto-motivo"><span class="coracao-pequeno">❤️</span> Pela sua coragem silenciosa de enfrentar tudo por nós</span>
+                </div>
+
+                <div class="card-motivo">
+                    <span class="numero-motivo" aria-hidden="true">12</span>
+                    <span class="texto-motivo"><span class="coracao-pequeno">❤️</span> Por cada sacrifício que fez sem nunca pedir reconhecimento</span>
+                </div>
+
+                <div class="card-motivo">
+                    <span class="numero-motivo" aria-hidden="true">13</span>
+                    <span class="texto-motivo"><span class="coracao-pequeno">❤️</span> Pelo seu jeito único de me entender sem precisar de palavras</span>
+                </div>
+
+                <div class="card-motivo">
+                    <span class="numero-motivo" aria-hidden="true">14</span>
+                    <span class="texto-motivo"><span class="coracao-pequeno">❤️</span> Por transformar qualquer casa em um lar cheio de amor e afeto</span>
+                </div>
+
+                <div class="card-motivo">
+                    <span class="numero-motivo" aria-hidden="true">15</span>
+                    <span class="texto-motivo"><span class="coracao-pequeno">❤️</span> Pela sua voz que tem o poder de acalmar minha alma inteira</span>
+                </div>
+
+                <div class="card-motivo">
+                    <span class="numero-motivo" aria-hidden="true">16</span>
+                    <span class="texto-motivo"><span class="coracao-pequeno">❤️</span> Por me ensinar a ser forte e gentil ao mesmo tempo</span>
+                </div>
+
+                <div class="card-motivo">
+                    <span class="numero-motivo" aria-hidden="true">17</span>
+                    <span class="texto-motivo"><span class="coracao-pequeno">❤️</span> Pelo seu amor generoso que nunca cobra nada em troca</span>
+                </div>
+
+                <div class="card-motivo">
+                    <span class="numero-motivo" aria-hidden="true">18</span>
+                    <span class="texto-motivo"><span class="coracao-pequeno">❤️</span> Por ser exatamente quem você é — a melhor mãe do mundo</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SEÇÃO: FRASES CURTAS EM BLOCOS ELEGANTES
+             Pequenas declarações de amor em caixas estilizadas
+             ============================================================ -->
+        <section class="secao-frases" aria-labelledby="titulo-frases">
+            <h2 class="titulo-secao" id="titulo-frases">✨ Pequenas Verdades Sobre Você</h2>
+
+            <div class="grade-frases">
+
+                <div class="bloco-frase">
+                    <span class="icone-frase" aria-hidden="true">💗</span>
+                    <p>Te amo mais do que palavras podem explicar</p>
+                </div>
+
+                <div class="bloco-frase">
+                    <span class="icone-frase" aria-hidden="true">⚓</span>
+                    <p>Você é meu porto seguro</p>
+                </div>
+
+                <div class="bloco-frase">
+                    <span class="icone-frase" aria-hidden="true">🏠</span>
+                    <p>Seu abraço é meu lugar favorito</p>
+                </div>
+
+                <div class="bloco-frase">
+                    <span class="icone-frase" aria-hidden="true">☀️</span>
+                    <p>Minha vida é melhor por sua causa</p>
+                </div>
+
+                <div class="bloco-frase">
+                    <span class="icone-frase" aria-hidden="true">🎁</span>
+                    <p>Você é meu maior presente</p>
+                </div>
+
+                <div class="bloco-frase">
+                    <span class="icone-frase" aria-hidden="true">🌍</span>
+                    <p>Você merece o mundo inteiro</p>
+                </div>
+
+                <div class="bloco-frase">
+                    <span class="icone-frase" aria-hidden="true">💎</span>
+                    <p>Seu amor é minha maior herança</p>
+                </div>
+
+                <div class="bloco-frase">
+                    <span class="icone-frase" aria-hidden="true">🌟</span>
+                    <p>Sou quem sou graças a você</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SEÇÃO: CARTA FINAL
+             O momento mais profundo e emocionante do site
+             ============================================================ -->
+        <section class="secao-carta-final" aria-labelledby="titulo-carta-final">
+            <h2 class="titulo-carta" id="titulo-carta-final">💌 Minha Carta Para Você</h2>
+
+            <p class="texto-carta">
+                Mãe, se eu pudesse colocar em palavras tudo o que sinto, ainda assim não seria suficiente.
+                Você é a razão de tantas coisas boas na minha vida. Cada passo que dei, cada conquista,
+                cada sorriso genuíno — tudo tem um pedacinho de você. Você me ensinou o que é amor
+                antes mesmo de eu entender o significado dessa palavra. Me mostrou que força e doçura
+                podem andar juntas, e que o coração de uma mãe é o lugar mais seguro do universo.
+            </p>
+
+            <p class="texto-carta">
+                Neste dia especial, meu maior desejo é que você sinta pelo menos uma fração de todo
+                o amor que você espalha pelo mundo. Que você se olhe no espelho e veja a mulher
+                incrível, guerreira, linda e iluminada que eu vejo. Que você se permita receber
+                todo o carinho que merece. Porque você, mãe, é simplesmente extraordinária.
+            </p>
+
+            <div class="separador-carta" aria-hidden="true">
+                <span class="tracejado"></span>
+                <span class="icone-separador">💛</span>
+                <span class="tracejado"></span>
+            </div>
+
+            <p class="frase-marcante">
+                Se eu pudesse escolher mil vezes, em todas elas eu escolheria você como minha mãe.
+            </p>
+        </section>
+
+        <!-- ============================================================
+             RODAPÉ — Assinatura final com amor
+             ============================================================ -->
+        <footer class="rodape">
+            <p class="texto-rodape">
+                Com todo meu amor, do seu filho <span class="coracao-rodape" aria-label="coração">💖</span>
+            </p>
+            <p class="assinatura">Para sempre grato por ter você como minha mãe</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
